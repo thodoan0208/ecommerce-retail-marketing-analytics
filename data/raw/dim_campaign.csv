@@ -1,0 +1,8 @@
+campaign_id,marketing_channel,campaign_name,channel_type,is_paid
+11,Google Ads,Search,Paid,1
+21,Meta Ads,Prospecting,Paid,1
+22,Meta Ads,Retargeting,Paid,1
+31,TikTok Ads,Video,Paid,1
+41,Email,CRM,Owned,0
+51,Organic,Direct,Organic,0
+61,Walk-in,Store traffic,Offline,0

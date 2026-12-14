@@ -1,0 +1,8 @@
+digraph G {
+ graph [rankdir=LR,bgcolor="white",pad=.25,label="Retail logical warehouse | conformed dimensions",labelloc=t,fontname="Arial",fontsize=17];
+ node [shape=box,style="rounded,filled",fillcolor="#E6EFF9",fontname="Arial",fontsize=11];
+ edge [color="#7891AA",arrowsize=.6];
+ date [label="dim_date\nPK date_key"]; store [label="dim_store\nPK store_id"]; product [label="dim_product\nPK product_id"]; cust [label="dim_customer\nPK customer_id"]; campaign [label="dim_campaign\nPK campaign_id"];
+ orders [label="fact_orders\nPK order_id",fillcolor="#D9EDE5"]; lines [label="fact_order_lines\nPK line_id",fillcolor="#D9EDE5"]; inv [label="fact_inventory_daily\nPK date + store + SKU",fillcolor="#D9EDE5"]; ads [label="fact_ads_daily\nPK date + campaign",fillcolor="#D9EDE5"];
+ date -> orders; store -> orders; cust -> orders; campaign -> orders; orders -> lines; product -> lines; date -> inv; store -> inv; product -> inv; date -> ads; campaign -> ads;
+}

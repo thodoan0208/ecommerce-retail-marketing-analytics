@@ -1,0 +1,61 @@
+product_id,sku,product_name,category,subcategory,color,size,list_price_cents,unit_cost_cents
+1,SKU-001,Midi 01,Dresses,Midi,Black,S,3600,1536
+2,SKU-002,Mini 02,Dresses,Mini,Ivory,M,10300,4979
+3,SKU-003,Midi 03,Dresses,Midi,Blue,L,7900,3930
+4,SKU-004,Mini 04,Dresses,Mini,Tan,S,12200,4370
+5,SKU-005,Midi 05,Dresses,Midi,Black,M,7600,4058
+6,SKU-006,Mini 06,Dresses,Mini,Ivory,L,6300,3219
+7,SKU-007,Midi 07,Dresses,Midi,Blue,S,7100,3209
+8,SKU-008,Mini 08,Dresses,Mini,Tan,M,5000,2560
+9,SKU-009,Midi 09,Dresses,Midi,Black,L,4400,1795
+10,SKU-010,Mini 10,Dresses,Mini,Ivory,S,10100,5318
+11,SKU-011,Midi 11,Dresses,Midi,Blue,M,10100,4370
+12,SKU-012,Mini 12,Dresses,Mini,Tan,L,4600,1674
+13,SKU-013,Shirts 13,Tops,Shirts,Black,S,11700,6351
+14,SKU-014,Knit 14,Tops,Knit,Ivory,M,10000,4115
+15,SKU-015,Shirts 15,Tops,Shirts,Blue,L,10500,3765
+16,SKU-016,Knit 16,Tops,Knit,Tan,S,4600,1748
+17,SKU-017,Shirts 17,Tops,Shirts,Black,M,11900,6107
+18,SKU-018,Knit 18,Tops,Knit,Ivory,L,7000,2791
+19,SKU-019,Shirts 19,Tops,Shirts,Blue,S,7000,2907
+20,SKU-020,Knit 20,Tops,Knit,Tan,M,10600,5090
+21,SKU-021,Shirts 21,Tops,Shirts,Black,L,10800,3581
+22,SKU-022,Knit 22,Tops,Knit,Ivory,S,4700,2238
+23,SKU-023,Shirts 23,Tops,Shirts,Blue,M,5400,2327
+24,SKU-024,Knit 24,Tops,Knit,Tan,L,10300,3716
+25,SKU-025,Jeans 25,Denim,Jeans,Black,S,7000,3035
+26,SKU-026,Skirts 26,Denim,Skirts,Ivory,M,9200,4584
+27,SKU-027,Jeans 27,Denim,Jeans,Blue,L,8200,3715
+28,SKU-028,Skirts 28,Denim,Skirts,Tan,S,8100,2728
+29,SKU-029,Jeans 29,Denim,Jeans,Black,M,12300,5164
+30,SKU-030,Skirts 30,Denim,Skirts,Ivory,L,4800,1831
+31,SKU-031,Jeans 31,Denim,Jeans,Blue,S,11100,4380
+32,SKU-032,Skirts 32,Denim,Skirts,Tan,M,5500,2489
+33,SKU-033,Jeans 33,Denim,Jeans,Black,L,12400,5201
+34,SKU-034,Skirts 34,Denim,Skirts,Ivory,S,9200,3374
+35,SKU-035,Jeans 35,Denim,Jeans,Blue,M,3800,1858
+36,SKU-036,Skirts 36,Denim,Skirts,Tan,L,3600,1316
+37,SKU-037,Blazer 37,Outerwear,Blazer,Black,S,11800,5702
+38,SKU-038,Jacket 38,Outerwear,Jacket,Ivory,M,4200,1738
+39,SKU-039,Blazer 39,Outerwear,Blazer,Blue,L,9400,3850
+40,SKU-040,Jacket 40,Outerwear,Jacket,Tan,S,8900,3168
+41,SKU-041,Blazer 41,Outerwear,Blazer,Black,M,6300,3049
+42,SKU-042,Jacket 42,Outerwear,Jacket,Ivory,L,11600,6301
+43,SKU-043,Blazer 43,Outerwear,Blazer,Blue,S,5300,2273
+44,SKU-044,Jacket 44,Outerwear,Jacket,Tan,M,9700,3407
+45,SKU-045,Blazer 45,Outerwear,Blazer,Black,L,4000,1498
+46,SKU-046,Jacket 46,Outerwear,Jacket,Ivory,S,7200,3293
+47,SKU-047,Blazer 47,Outerwear,Blazer,Blue,M,7200,3577
+48,SKU-048,Jacket 48,Outerwear,Jacket,Tan,L,11100,4718
+49,SKU-049,Bags 49,Accessories,Bags,Black,One size,4100,1939
+50,SKU-050,Belts 50,Accessories,Belts,Ivory,One size,8400,3540
+51,SKU-051,Bags 51,Accessories,Bags,Blue,One size,4500,1812
+52,SKU-052,Belts 52,Accessories,Belts,Tan,One size,7500,2646
+53,SKU-053,Bags 53,Accessories,Bags,Black,One size,10400,5549
+54,SKU-054,Belts 54,Accessories,Belts,Ivory,One size,4400,1788
+55,SKU-055,Bags 55,Accessories,Bags,Blue,One size,5600,3029
+56,SKU-056,Belts 56,Accessories,Belts,Tan,One size,3000,1507
+57,SKU-057,Bags 57,Accessories,Bags,Black,One size,5400,2365
+58,SKU-058,Belts 58,Accessories,Belts,Ivory,One size,7500,3418
+59,SKU-059,Bags 59,Accessories,Bags,Blue,One size,10600,4271
+60,SKU-060,Belts 60,Accessories,Belts,Tan,One size,5300,2261

@@ -1,0 +1,5 @@
+store_id,store_name,sales_channel,country,city
+1,Online warehouse,Online,Vietnam,HCMC
+2,District 1,In-store,Vietnam,HCMC
+3,District 7,In-store,Vietnam,HCMC
+4,Hanoi flagship,In-store,Vietnam,Hanoi

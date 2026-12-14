@@ -1,0 +1,8 @@
+marketing_channel,campaign_name,spend_usd,revenue_usd,orders,new_buyers,ctr_pct,cpc_usd,roas,paid_cac_usd,contribution_usd
+Walk-in,Store traffic,0.0,3889536.95,38282,7004,,,,,2069507.76
+Google Ads,Search,128219.24,655834.3,6789,1258,4.5,0.39,5.11,101.92,220642.16
+Meta Ads,Prospecting,69781.84,511469.55,5358,952,2.3,0.3,7.33,73.3,202708.85
+Organic,Direct,0.0,480649.7,4996,964,,,,,255764.99
+TikTok Ads,Video,53314.18,473655.05,4900,871,1.61,0.24,8.88,61.21,198029.18
+Meta Ads,Retargeting,56811.38,431563.6,4458,381,4.01,0.35,7.6,149.11,173393.0
+Email,CRM,0.0,278765.35,2937,248,,,,,148106.27

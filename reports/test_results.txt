@@ -1,0 +1,25 @@
+test_ad_spine (tests.test_quality.Quality.test_ad_spine) ... ok
+test_analytical_queries (tests.test_quality.Quality.test_analytical_queries) ... ok
+test_cogs_reconciliation (tests.test_quality.Quality.test_cogs_reconciliation) ... ok
+test_complete_inventory_spine (tests.test_quality.Quality.test_complete_inventory_spine) ... ok
+test_duplicate_rejected (tests.test_quality.Quality.test_duplicate_rejected) ... ok
+test_fk (tests.test_quality.Quality.test_fk) ... ok
+test_gross_sales (tests.test_quality.Quality.test_gross_sales) ... ok
+test_inventory_continuity (tests.test_quality.Quality.test_inventory_continuity) ... ok
+test_net_cogs (tests.test_quality.Quality.test_net_cogs) ... ok
+test_new_buyers (tests.test_quality.Quality.test_new_buyers) ... ok
+test_nonempty_orders (tests.test_quality.Quality.test_nonempty_orders) ... ok
+test_online_attribution (tests.test_quality.Quality.test_online_attribution) ... ok
+test_order_reconciliation (tests.test_quality.Quality.test_order_reconciliation) ... ok
+test_refund (tests.test_quality.Quality.test_refund) ... ok
+test_revenue_reconciliation (tests.test_quality.Quality.test_revenue_reconciliation) ... ok
+test_rfm_reconciliation (tests.test_quality.Quality.test_rfm_reconciliation) ... ok
+test_sales_stock_key (tests.test_quality.Quality.test_sales_stock_key) ... ok
+test_sales_stock_reconciliation (tests.test_quality.Quality.test_sales_stock_reconciliation) ... ok
+test_spend_reconciliation (tests.test_quality.Quality.test_spend_reconciliation) ... ok
+test_stock_balance (tests.test_quality.Quality.test_stock_balance) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 8.895s
+
+OK

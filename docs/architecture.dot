@@ -1,0 +1,15 @@
+digraph G {
+ graph [rankdir=TB,bgcolor="white",pad=.3,nodesep=.35,ranksep=.5,label="Fashion Retail Intelligence | data architecture",labelloc=t,fontname="Arial",fontsize=20];
+ node [shape=box,style="rounded,filled",fillcolor="#E7F0F3",color="#688A94",fontname="Arial",fontsize=11,margin=".15,.12"];
+ edge [color="#718A94",arrowsize=.7];
+ {rank=same; orders [label="E-commerce + POS\nOrders and line items"]; inventory [label="Inventory snapshots\nReceipts / sales / returns"]; ads [label="Paid media\nGoogle / Meta / TikTok"]; crm [label="CRM / Product master\nFictional IDs and SKU attributes"];}
+ orders -> ingest; inventory -> ingest; ads -> ingest; crm -> ingest;
+ ingest [label="Python seed-42 generator\nRaw CSV | integer USD cents"];
+ ingest -> warehouse;
+ warehouse [label="SQLite data warehouse\nConformed dimensions | separate fact grains"];
+ warehouse -> validation; warehouse -> mart;
+ validation [label="20 automated tests\nStock roll-forward, keys, spend/revenue",fillcolor="#DCEFE6"]; validation -> mart [style=dashed];
+ mart [label="Analytical views\nLine sales • daily inventory • campaign day • RFM"];
+ mart -> bi; mart -> analysis;
+ {rank=same; bi [label="Power BI specification\n6 pages, DAX measures",fillcolor="#DCEFE6"]; analysis [label="Python + Colab\nCommercial insights & recommendations",fillcolor="#DCEFE6"];}
+}
