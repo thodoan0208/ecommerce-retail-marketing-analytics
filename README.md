@@ -73,5 +73,3 @@ All 20 local tests pass: PK/FK, inventory spine and continuity, inventory unit l
 - RFM NTILE deterministic ties, descriptive full-observation snapshot, not churn prediction. Dataset has fictional IDs, no real customer data.
 - Power BI DAX specification is not native runtime-tested; SQL local execution and notebook code verification are documented, not cloud deployment. Repository not published.
 
-## Study and interview
-[Hướng dẫn thực hành tiếng Việt](docs/learning_guide_vi.md). Explain facts versus dimensions, distinct counts, snapshots, data reconciliation, margin, merchandise actions and experimental validation. Present as personal synthetic work only after reproducing and understanding it.
